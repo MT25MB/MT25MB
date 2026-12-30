@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="258" viewBox="0 0 480 258" role="img" aria-label="Most used languages for MT25MB">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    .label { font-size: 13px; font-weight: 600; }
+    .pct { font-size: 12px; fill: #c9d1d9; }
+    .dim { font-size: 10px; fill: #7d8590; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .cursor { animation: blink 1s steps(1) infinite; }
+  </style>
+  <rect x="1" y="1" width="478" height="256" rx="8" fill="#0d1117" stroke="#00ff9c" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="20" y="31" class="mono label" fill="#00ff9c">&gt; most_used_languages.sh</text>
+  <rect x="228" y="19" width="8" height="14" fill="#00ff9c" class="cursor"/>
+  <line x1="20" y1="45" x2="460" y2="45" stroke="#00ff9c" stroke-opacity="0.25"/>
+  <rect x="12" y="50" width="456" height="26" rx="4" fill="#00ff9c" opacity="0">
+    <animate attributeName="opacity" values="0;0.10;0" keyTimes="0;0.5;1" dur="7s" begin="0s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="26" cy="61" r="4" fill="#3572A5"/>
+  <text x="38" y="66" class="mono label" fill="#e6edf3">Python</text>
+  <rect x="132" y="54" width="246" height="10" rx="2" fill="#161b22" stroke="#30363d" stroke-width="0.5"/>
+  <rect x="132" y="54" width="233.9" height="10" rx="2" fill="#3572A5">
+    <animate attributeName="width" from="0" to="233.9" dur="0.9s" begin="0.00s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+  </rect>
+  <text x="460" y="66" text-anchor="end" class="mono pct">52.3%</text>
+  <rect x="12" y="78" width="456" height="26" rx="4" fill="#00ff9c" opacity="0">
+    <animate attributeName="opacity" values="0;0.10;0" keyTimes="0;0.5;1" dur="7s" begin="1s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="26" cy="89" r="4" fill="#f1e05a"/>
+  <text x="38" y="94" class="mono label" fill="#e6edf3">JavaScript</text>
+  <rect x="132" y="82" width="246" height="10" rx="2" fill="#161b22" stroke="#30363d" stroke-width="0.5"/>
+  <rect x="132" y="82" width="68.7" height="10" rx="2" fill="#f1e05a">
+    <animate attributeName="width" from="0" to="68.7" dur="0.9s" begin="0.15s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+  </rect>
+  <text x="460" y="94" text-anchor="end" class="mono pct">15.4%</text>
+  <rect x="12" y="106" width="456" height="26" rx="4" fill="#00ff9c" opacity="0">
+    <animate attributeName="opacity" values="0;0.10;0" keyTimes="0;0.5;1" dur="7s" begin="2s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="26" cy="117" r="4" fill="#3178c6"/>
+  <text x="38" y="122" class="mono label" fill="#e6edf3">TypeScript</text>
+  <rect x="132" y="110" width="246" height="10" rx="2" fill="#161b22" stroke="#30363d" stroke-width="0.5"/>
+  <rect x="132" y="110" width="63.4" height="10" rx="2" fill="#3178c6">
+    <animate attributeName="width" from="0" to="63.4" dur="0.9s" begin="0.30s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+  </rect>
+  <text x="460" y="122" text-anchor="end" class="mono pct">14.2%</text>
+  <rect x="12" y="134" width="456" height="26" rx="4" fill="#00ff9c" opacity="0">
+    <animate attributeName="opacity" values="0;0.10;0" keyTimes="0;0.5;1" dur="7s" begin="3s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="26" cy="145" r="4" fill="#e34c26"/>
+  <text x="38" y="150" class="mono label" fill="#e6edf3">HTML</text>
+  <rect x="132" y="138" width="246" height="10" rx="2" fill="#161b22" stroke="#30363d" stroke-width="0.5"/>
+  <rect x="132" y="138" width="22.5" height="10" rx="2" fill="#e34c26">
+    <animate attributeName="width" from="0" to="22.5" dur="0.9s" begin="0.45s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+  </rect>
+  <text x="460" y="150" text-anchor="end" class="mono pct">5.0%</text>
+  <rect x="12" y="162" width="456" height="26" rx="4" fill="#00ff9c" opacity="0">
+    <animate attributeName="opacity" values="0;0.10;0" keyTimes="0;0.5;1" dur="7s" begin="4s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="26" cy="173" r="4" fill="#89e051"/>
+  <text x="38" y="178" class="mono label" fill="#e6edf3">Shell</text>
+  <rect x="132" y="166" width="246" height="10" rx="2" fill="#161b22" stroke="#30363d" stroke-width="0.5"/>
+  <rect x="132" y="166" width="22.4" height="10" rx="2" fill="#89e051">
+    <animate attributeName="width" from="0" to="22.4" dur="0.9s" begin="0.60s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+  </rect>
+  <text x="460" y="178" text-anchor="end" class="mono pct">5.0%</text>
+  <rect x="12" y="190" width="456" height="26" rx="4" fill="#00ff9c" opacity="0">
+    <animate attributeName="opacity" values="0;0.10;0" keyTimes="0;0.5;1" dur="7s" begin="5s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="26" cy="201" r="4" fill="#663399"/>
+  <text x="38" y="206" class="mono label" fill="#e6edf3">CSS</text>
+  <rect x="132" y="194" width="246" height="10" rx="2" fill="#161b22" stroke="#30363d" stroke-width="0.5"/>
+  <rect x="132" y="194" width="19.7" height="10" rx="2" fill="#663399">
+    <animate attributeName="width" from="0" to="19.7" dur="0.9s" begin="0.75s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+  </rect>
+  <text x="460" y="206" text-anchor="end" class="mono pct">4.4%</text>
+  <rect x="12" y="218" width="456" height="26" rx="4" fill="#00ff9c" opacity="0">
+    <animate attributeName="opacity" values="0;0.10;0" keyTimes="0;0.5;1" dur="7s" begin="6s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="26" cy="229" r="4" fill="#8b949e"/>
+  <text x="38" y="234" class="mono label" fill="#e6edf3">Other</text>
+  <rect x="132" y="222" width="246" height="10" rx="2" fill="#161b22" stroke="#30363d" stroke-width="0.5"/>
+  <rect x="132" y="222" width="16.6" height="10" rx="2" fill="#8b949e">
+    <animate attributeName="width" from="0" to="16.6" dur="0.9s" begin="0.90s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+  </rect>
+  <text x="460" y="234" text-anchor="end" class="mono pct">3.7%</text>
+  <line x1="20" y1="232" x2="460" y2="232" stroke="#00ff9c" stroke-opacity="0.25"/>
+  <text x="20" y="248" class="mono dim">20 repos // bytes counted by GitHub</text>
+  <text x="460" y="248" text-anchor="end" class="mono dim" fill="#00ff9c">MT25MB_</text>
+</svg>

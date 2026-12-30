@@ -21,6 +21,9 @@
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/MT25MB?tab=repositories&q=language%3Apython)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/MT25MB?tab=repositories&q=language%3Atypescript)
 
+![What MT25MB builds](assets/typing.svg)
+![Most used languages](assets/languages.svg)
+
 </div>
 
 ## // boot.log
@@ -41,17 +44,3 @@
 |  stays on your machine.                                          |
 +------------------------------------------------------------------+
 ```
-
-<div align="center">
-
-```text
-                     /\
-                    /  \
-                   / /\ \
-                  / /  \ \
-                 / /    \ \
-                /_/      \_\
-        SKI COACH DEV  //  BUILD LOCAL, BUILD KIND
-```
-
-</div>
