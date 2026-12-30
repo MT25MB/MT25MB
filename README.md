@@ -42,15 +42,6 @@
 +------------------------------------------------------------------+
 ```
 
-## // telemetry
-
-<div align="center">
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=MT25MB&show_icons=true&theme=matrix&hide_border=true)](https://github.com/MT25MB)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MT25MB&layout=compact&theme=matrix&hide_border=true)](https://github.com/MT25MB?tab=repositories)
-
-</div>
-
 <div align="center">
 
 ```text
