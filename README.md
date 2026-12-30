@@ -25,22 +25,3 @@
 ![Most used languages](assets/languages.svg)
 
 </div>
-
-## // boot.log
-
-```text
-+------------------------------------------------------------------+
-|  mt25mb@local:~$ ./whoami --verbose                              |
-|  > Milan M. - AKA SkiCoach Dev                                   |
-|  > software that respects the person behind the screen           |
-|                                                                  |
-|  mt25mb@local:~$ cat manifest.txt                                |
-|  [1] small models that run on weak hardware                      |
-|  [2] voice and vision tools for blind and hands-free use         |
-|  [3] calm software for older adults, with guardrails that work   |
-|  [4] agents and network tools that treat log lines as untrusted  |
-|                                                                  |
-|  mt25mb@local:~$ echo $DATA_POLICY                               |
-|  stays on your machine.                                          |
-+------------------------------------------------------------------+
-```
